@@ -1,0 +1,3 @@
+Estoy trabajando en la parte de los estudiantes solventes y dondo se calcula el progreso del estudiante a ver si esta en cualquier de las casillas-pestañas 
+.. en ese tendré que buscar el inventario de entregables que corresponde a la temporada en curso ,
+   para cuando se agrupen los alumnos con entregables comparar cuantas veces este el estudiante con un entregable y comparar la veces en que se agrupa con la del inventario para ver si cuenta uno o no si hay un estudiante con el total equivalente al del inventario contará uno y solo asi mostrará la pestaña de estudiantes solventes XD soso
